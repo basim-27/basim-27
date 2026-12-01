@@ -1,144 +1,161 @@
 
 <!--
-  BASIM // PREMIUM DEVELOPER README
-  Theme: Midnight | Electric Cyan | Ice Blue
+  BASIM — SIGNATURE EDITION
+  Luxury / Minimal / Monochrome
+  Black • Platinum • Silver
 -->
 
-<!-- =============== CINEMATIC HEADER =============== -->
+<!-- =============== SIGNATURE HEADER =============== -->
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,35:003B5C,70:0077B6,100:00D9FF&height=260&section=header&text=BASIM&fontSize=75&fontColor=FFFFFF&fontAlignY=38&desc=BEYOND%20THE%20CODE&descSize=17&descAlignY=57&animation=twinkling" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080A0E,30:303944,65:AEB7C4,100:252B34&height=210&section=header&animation=twinkling" />
+</p>
+
+<h1 align="center">MUHAMMAD BASIM</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=15&duration=3000&pause=1000&color=AEB7C4&center=true&vCenter=true&width=500&height=40&lines=Crafting+Digital+Experiences.;Building+With+Purpose.;Always+Learning.+Always+Evolving." />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=2200&pause=650&color=00D9FF&center=true&vCenter=true&width=600&height=45&lines=FULL-STACK+DEVELOPER+IN+PROGRESS;DESIGNING+%26+BUILDING+DIGITAL+EXPERIENCES;TURNING+IDEAS+INTO+REALITY;ALWAYS+LEARNING.+ALWAYS+EVOLVING." />
+  <a href="https://github.com/basim-27">
+    <img src="https://komarev.com/ghpvc/?username=basim-27&style=flat-square&color=68717D&label=PROFILE+VIEWS" />
+  </a>
+  <a href="https://github.com/basim-27?tab=followers">
+    <img src="https://img.shields.io/github/followers/basim-27?style=flat-square&color=68717D&label=FOLLOWERS&logo=github" />
+  </a>
 </p>
+
+<!-- =============== ANIMATED SIGNATURE =============== -->
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=basim-27&style=for-the-badge&color=00D9FF&label=PROFILE+VIEWS" />
-  <img src="https://img.shields.io/github/followers/basim-27?style=for-the-badge&color=0077B6&logo=github&label=FOLLOWERS" />
-  <img src="https://img.shields.io/github/stars/basim-27?style=for-the-badge&color=00D9FF&logo=github&label=STARS" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=11&duration=2500&pause=1000&color=8793A2&center=true&vCenter=true&width=420&height=25&lines=INDEPENDENT+THINKING.;INTENTIONAL+BUILDING.;CONTINUOUS+IMPROVEMENT." />
 </p>
 
-<!-- =============== ANIMATED INTRO =============== -->
+<!-- =============== SECTION DIVIDER =============== -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=13&duration=1800&pause=500&color=55DDF5&center=true&vCenter=true&width=500&height=30&lines=%3E+INITIALIZING+DEVELOPER+PROFILE...;%3E+LOADING+CREATIVITY...;%3E+SYSTEM+STATUS%3A+BUILDING." />
+  <img width="85%" src="https://capsule-render.vercel.app/api?type=rect&color=0:303944,50:C0C6CE,100:303944&height=2&section=header&animation=twinkling" />
 </p>
-
----
 
 <!-- =============== ABOUT =============== -->
 
-<h3 align="center">01 / THE DEVELOPER</h3>
+<h3 align="center">01 &nbsp; / &nbsp; ABOUT</h3>
 
 <p align="center">
   I'm <b>Muhammad Basim</b>, a developer from Pakistan.
 </p>
 
 <p align="center">
-  Currently studying at <b>Saylani Mass IT Training (SMIT)</b>.<br/>
-  Exploring web technologies and building projects.<br/>
-  Focused on becoming a professional Full-Stack Developer.
+  Currently studying Modern Web Application Development at
+  <b>Saylani Mass IT Training (SMIT)</b>.
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=12&duration=2000&pause=600&color=00D9FF&center=true&vCenter=true&width=450&height=25&lines=THINK.+CREATE.+BUILD.+REPEAT.;CODE+IS+MY+CREATIVE+SPACE." />
+  Interested in technology, programming and creating meaningful digital experiences.
 </p>
 
-<!-- =============== ANIMATED SEPARATOR =============== -->
+<!-- =============== DIVIDER =============== -->
 
 <p align="center">
-  <img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:00D9FF,100:020617&height=3&section=header&animation=twinkling" />
+  <img width="85%" src="https://capsule-render.vercel.app/api?type=rect&color=0:303944,50:C0C6CE,100:303944&height=2&section=header&animation=twinkling" />
 </p>
 
-<!-- =============== TECH STACK =============== -->
+<!-- =============== TECHNOLOGY =============== -->
 
-<h3 align="center">02 / TECHNOLOGY MATRIX</h3>
+<h3 align="center">02 &nbsp; / &nbsp; TECHNOLOGIES</h3>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,git,github,vscode&theme=dark" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=12&duration=1800&pause=600&color=00D9FF&center=true&vCenter=true&width=400&height=25&lines=EXPLORE+NEW+TECHNOLOGIES;MASTER+THE+FUNDAMENTALS;BUILD+SOMETHING+MEANINGFUL" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=11&duration=2800&pause=900&color=AEB7C4&center=true&vCenter=true&width=420&height=25&lines=LEARN.+EXPERIMENT.+CREATE.;TURNING+KNOWLEDGE+INTO+EXPERIENCE." />
 </p>
 
-<!-- =============== PROJECTS =============== -->
+<!-- =============== DIVIDER =============== -->
 
 <p align="center">
-  <img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:00D9FF,100:020617&height=3&section=header&animation=twinkling" />
+  <img width="85%" src="https://capsule-render.vercel.app/api?type=rect&color=0:303944,50:C0C6CE,100:303944&height=2&section=header&animation=twinkling" />
 </p>
 
-<h3 align="center">03 / SELECTED PROJECTS</h3>
+<!-- =============== SELECTED WORK =============== -->
+
+<h3 align="center">03 &nbsp; / &nbsp; SELECTED WORK</h3>
 
 <p align="center">
   <a href="https://github.com/basim-27/TITAN-Website">
-    <img src="https://img.shields.io/badge/TITAN_WEBSITE-Explore-00D9FF?style=for-the-badge&logo=github&logoColor=black" />
+    <img src="https://img.shields.io/badge/TITAN_WEBSITE-303944?style=flat-square&logo=github&logoColor=white" />
   </a>
+  &nbsp;
   <a href="https://github.com/basim-27/functional-calculator">
-    <img src="https://img.shields.io/badge/FUNCTIONAL_CALCULATOR-Explore-0077B6?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/FUNCTIONAL_CALCULATOR-303944?style=flat-square&logo=github&logoColor=white" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/basim-27/saylani-welfare-clone">
-    <img src="https://img.shields.io/badge/SAYLANI_CLONE-Explore-0077B6?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/SAYLANI_CLONE-303944?style=flat-square&logo=github&logoColor=white" />
   </a>
+  &nbsp;
   <a href="https://github.com/basim-27/landing-page">
-    <img src="https://img.shields.io/badge/FITLIFE_LANDING-Explore-00D9FF?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/FITLIFE_LANDING-303944?style=flat-square&logo=github&logoColor=white" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/basim-27?tab=repositories">
-    <img src="https://img.shields.io/badge/ALL_PROJECTS-EXPLORE-161B22?style=for-the-badge&logo=github&logoColor=00D9FF" />
+    <img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-68717D?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
-<!-- =============== CONTRIBUTION ACTIVITY =============== -->
+<!-- =============== DIVIDER =============== -->
 
 <p align="center">
-  <img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:00D9FF,100:020617&height=3&section=header&animation=twinkling" />
+  <img width="85%" src="https://capsule-render.vercel.app/api?type=rect&color=0:303944,50:C0C6CE,100:303944&height=2&section=header&animation=twinkling" />
 </p>
 
-<h3 align="center">04 / CONTRIBUTION FREQUENCY</h3>
+<!-- =============== GITHUB ACTIVITY =============== -->
+
+<h3 align="center">04 &nbsp; / &nbsp; ACTIVITY</h3>
 
 <p align="center">
-  <img width="96%" src="https://ghchart.rshah.org/00D9FF/basim-27" alt="GitHub Contributions" />
+  <img width="96%" src="https://ghchart.rshah.org/9AA4B2/basim-27" alt="GitHub Contribution Activity" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=12&duration=2200&pause=600&color=00D9FF&center=true&vCenter=true&width=420&height=25&lines=EVERY+COMMIT+COUNTS.;CONSISTENCY+CREATES+PROGRESS." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=11&duration=3000&pause=1000&color=AEB7C4&center=true&vCenter=true&width=420&height=25&lines=CONSISTENCY+OVER+PERFECTION.;PROGRESS+OVER+EXCUSES." />
+</p>
+
+<!-- =============== DIVIDER =============== -->
+
+<p align="center">
+  <img width="85%" src="https://capsule-render.vercel.app/api?type=rect&color=0:303944,50:C0C6CE,100:303944&height=2&section=header&animation=twinkling" />
 </p>
 
 <!-- =============== CONNECT =============== -->
 
-<p align="center">
-  <img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:00D9FF,100:020617&height=3&section=header&animation=twinkling" />
-</p>
-
-<h3 align="center">05 / CONNECT WITH ME</h3>
+<h3 align="center">05 &nbsp; / &nbsp; CONNECT</h3>
 
 <p align="center">
   <a href="https://github.com/basim-27">
-    <img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF" />
+    <img src="https://img.shields.io/badge/GITHUB-303944?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://muhammadbasim.netlify.app/">
-    <img src="https://img.shields.io/badge/PORTFOLIO-003B5C?style=for-the-badge&logo=googlechrome&logoColor=00D9FF" />
+    <img src="https://img.shields.io/badge/PORTFOLIO-303944?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
 </p>
 
-<!-- =============== CINEMATIC ENDING =============== -->
+<!-- =============== SIGNATURE FOOTER =============== -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=16&duration=2200&pause=800&color=00D9FF&center=true&vCenter=true&width=500&height=40&lines=THE+JOURNEY+CONTINUES...;NEXT+COMMIT.+NEXT+LEVEL.;THANKS+FOR+VISITING." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3000&pause=1000&color=AEB7C4&center=true&vCenter=true&width=500&height=35&lines=THANK+YOU+FOR+STOPPING+BY.;THE+JOURNEY+CONTINUES..." />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=shark&color=0:00D9FF,35:0077B6,70:003B5C,100:020617&height=190&section=footer&animation=twinkling" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:252B34,35:AEB7C4,70:303944,100:080A0E&height=160&section=footer&animation=twinkling" />
 </p>
 
 <p align="center">
-  <sub>CRAFTED WITH CURIOSITY · POWERED BY CODE</sub>
+  <sub>DESIGNED WITH INTENTION. BUILT WITH CURIOSITY.</sub>
 </p>
