@@ -69,7 +69,9 @@ I'm **Muhammad Basim**, a developer from Pakistan focused on building meaningful
 
 <p align="center">
   <img src="https://img.shields.io/github/followers/basim-27?style=for-the-badge&logo=github&label=FOLLOWERS&color=0077B6" />
-  <img src="https://img.shields.io/github/repos/basim-27?style=for-the-badge&logo=github&label=REPOSITORIES&color=00D9FF" />
+  
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fbasim-27&query=%24.public_repos&label=REPOSITORIES&logo=github&style=for-the-badge&color=00D9FF" />
+
   <img src="https://img.shields.io/github/stars/basim-27?style=for-the-badge&logo=github&label=STARS&color=0077B6" />
 </p>
 
