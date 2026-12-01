@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+<title id="title">The Silver City — Muhammad Basim</title>
+<desc id="desc">A midnight monochrome city skyline with platinum architecture and softly glowing ice-blue windows.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080b10"/><stop offset=".55" stop-color="#151c25"/><stop offset="1" stop-color="#080b10"/></linearGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#dce3eb"/><stop offset=".5" stop-color="#778493"/><stop offset="1" stop-color="#293440"/></linearGradient>
+  <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#c8eaff"/><stop offset="1" stop-color="#638ca9"/></linearGradient>
+  <filter id="blur"><feGaussianBlur stdDeviation="8"/></filter>
+  <pattern id="windows" width="22" height="25" patternUnits="userSpaceOnUse"><rect x="5" y="5" width="5" height="9" rx="1" fill="#a9d9f5" opacity=".68"/></pattern>
+</defs>
+<rect width="1200" height="430" fill="url(#bg)"/>
+<g fill="#dce7f0" opacity=".55">
+  <circle cx="95" cy="62" r="1.5"/><circle cx="182" cy="108" r="1"/><circle cx="302" cy="54" r="1.2"/><circle cx="420" cy="92" r="1"/><circle cx="565" cy="48" r="1.4"/><circle cx="694" cy="88" r="1"/><circle cx="823" cy="52" r="1.5"/><circle cx="958" cy="103" r="1"/><circle cx="1080" cy="65" r="1.3"/>
+</g>
+<circle cx="602" cy="190" r="145" fill="#9bc9e5" opacity=".055" filter="url(#blur)"/>
+<g stroke="#9ba8b6" stroke-opacity=".23" fill="none"><path d="M0 335H1200"/><path d="M0 360H1200"/></g>
+<!-- distant skyline -->
+<g fill="#202a35" opacity=".95">
+ <path d="M0 335V242h48v-28h35v121zM88 335V268h53v-51h27v118zM180 335V230h52v-24h26v129zM270 335V262h42v-70h25v143zM355 335V245h64v-38h28v128zM470 335V268h46v-58h27v125zM565 335V225h38v-27h30v137zM660 335V259h48v-62h26v138zM752 335V236h60v-32h28v131zM860 335V266h48v-51h31v120zM960 335V235h45v-27h31v127zM1055 335V263h53v-44h29v116zM1148 335V245h52v90z"/>
+</g>
+<!-- signature towers -->
+<g>
+ <path d="M72 335V190h100v145z" fill="#303b48" stroke="#9eabb9" stroke-opacity=".45"/>
+ <path d="M90 190l32-43 32 43z" fill="url(#metal)" opacity=".8"/>
+ <path d="M222 335V142h112v193z" fill="#26313d" stroke="#aeb9c5" stroke-opacity=".55"/>
+ <path d="M244 142h68l-10-35h-48z" fill="url(#metal)"/>
+ <path d="M274 107V78" stroke="#b9c7d4" stroke-width="2"/>
+ <path d="M420 335V172h125v163z" fill="#2a3541" stroke="#aeb9c5" stroke-opacity=".6"/>
+ <path d="M441 172v-29h83v29" fill="url(#metal)"/>
+ <path d="M480 143V88h5v55" fill="#aeb9c5"/>
+ <path d="M620 335V116h138v219z" fill="#202b36" stroke="#d0d8e1" stroke-opacity=".68"/>
+ <path d="M645 116l44-52 44 52z" fill="url(#metal)"/>
+ <path d="M689 64V32" stroke="#cbd5df" stroke-width="2"/>
+ <path d="M815 335V165h118v170z" fill="#293541" stroke="#aeb9c5" stroke-opacity=".55"/>
+ <path d="M838 165l36-38 36 38z" fill="url(#metal)"/>
+ <path d="M1010 335V205h105v130z" fill="#303b48" stroke="#aeb9c5" stroke-opacity=".45"/>
+ <path d="M1030 205l32-33 32 33z" fill="url(#metal)"/>
+</g>
+<!-- illuminated windows -->
+<g fill="url(#windows)" opacity=".9">
+ <path d="M82 201h80v125H82z"/><path d="M232 153h92v173h-92z"/><path d="M430 182h105v144H430z"/><path d="M631 128h116v198H631z"/><path d="M826 175h96v151h-96z"/><path d="M1020 215h85v111h-85z"/>
+</g>
+<g fill="#bfe7ff">
+ <rect x="120" y="220" width="7" height="12" rx="1"><animate attributeName="opacity" values=".35;1;.35" dur="3.4s" repeatCount="indefinite"/></rect>
+ <rect x="281" y="184" width="7" height="12" rx="1"><animate attributeName="opacity" values="1;.35;1" dur="4s" repeatCount="indefinite"/></rect>
+ <rect x="475" y="218" width="7" height="12" rx="1"><animate attributeName="opacity" values=".4;1;.4" dur="2.8s" repeatCount="indefinite"/></rect>
+ <rect x="684" y="169" width="8" height="13" rx="1"><animate attributeName="opacity" values=".35;1;.35" dur="3.1s" repeatCount="indefinite"/></rect>
+ <rect x="871" y="206" width="7" height="12" rx="1"><animate attributeName="opacity" values="1;.4;1" dur="3.7s" repeatCount="indefinite"/></rect>
+</g>
+<path d="M0 335H1200" stroke="#b8c5d2" stroke-opacity=".65"/>
+<path d="M0 336H1200" stroke="#8cc8ec" stroke-opacity=".18" stroke-width="8" filter="url(#blur)"/>
+<text x="600" y="382" text-anchor="middle" fill="#e5ebf1" font-family="Arial,Helvetica,sans-serif" font-size="25" letter-spacing="8">THE SILVER CITY</text>
+<text x="600" y="408" text-anchor="middle" fill="#8998a8" font-family="Arial,Helvetica,sans-serif" font-size="11" letter-spacing="4">BUILT ONE COMMIT AT A TIME</text>
+</svg>
