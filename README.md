@@ -1,5 +1,5 @@
 <!--
-  MUHAMMAD BASIM — THE SILVER CITY
+  MUHAMMAD BASIM — SIGNATURE EDITION
   Midnight / Platinum / Ice Blue
 -->
 
@@ -24,19 +24,7 @@
 
 ---
 
-<h3 align="center">01 / THE CITY</h3>
-
-<p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/basim-27/basim-27/main/assets/silver-city.svg" alt="The Silver City — Built one commit at a time" />
-</p>
-
-<p align="center">
-  <sub>A visual signature for the journey — every project, lesson and commit adds another light.</sub>
-</p>
-
----
-
-<h3 align="center">02 / ABOUT</h3>
+<h3 align="center">01 / ABOUT</h3>
 
 <p align="center">
   Developer from Pakistan, currently studying <b>Modern Web Application Development</b><br/>
@@ -50,7 +38,7 @@
 
 ---
 
-<h3 align="center">03 / TOOLKIT</h3>
+<h3 align="center">02 / TOOLKIT</h3>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,git,github,vscode&theme=dark" />
@@ -62,7 +50,7 @@
 
 ---
 
-<h3 align="center">04 / SELECTED WORK</h3>
+<h3 align="center">03 / SELECTED WORK</h3>
 
 <p align="center">
   <a href="https://github.com/basim-27/TITAN-Website"><img src="https://img.shields.io/badge/TITAN_WEBSITE-202A35?style=for-the-badge&logo=github&logoColor=D7E0E9" /></a>
@@ -81,7 +69,7 @@
 
 ---
 
-<h3 align="center">05 / CONTRIBUTION LOG</h3>
+<h3 align="center">04 / CONTRIBUTION LOG</h3>
 
 <p align="center">
   <img width="96%" src="https://ghchart.rshah.org/9AA4B2/basim-27" alt="GitHub contribution graph" />
@@ -93,7 +81,7 @@
 
 ---
 
-<h3 align="center">06 / FIND ME</h3>
+<h3 align="center">05 / FIND ME</h3>
 
 <p align="center">
   <a href="https://github.com/basim-27"><img src="https://img.shields.io/badge/GITHUB-202A35?style=for-the-badge&logo=github&logoColor=D7E0E9" /></a>
@@ -101,7 +89,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=12&duration=3200&pause=1000&color=B8C6D4&center=true&vCenter=true&width=440&height=30&lines=THANK+YOU+FOR+VISITING;THE+CITY+KEEPS+GROWING..." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=12&duration=3200&pause=1000&color=B8C6D4&center=true&vCenter=true&width=440&height=30&lines=THANK+YOU+FOR+VISITING;THE+JOURNEY+CONTINUES..." />
 </p>
 
 <p align="center">
