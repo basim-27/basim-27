@@ -43,35 +43,44 @@ I'm **Muhammad Basim**, a developer from Pakistan focused on building meaningful
 
 ---
 
+
 ### FEATURED WORK
 
 <p align="center">
   <a href="https://github.com/basim-27/TITAN-Website">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=basim-27&repo=TITAN-Website&theme=github_dark&hide_border=true" />
+    <img src="https://img.shields.io/badge/TITAN_WEBSITE-Explore-00D9FF?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://github.com/basim-27/functional-calculator">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=basim-27&repo=functional-calculator&theme=github_dark&hide_border=true" />
+    <img src="https://img.shields.io/badge/FUNCTIONAL_CALCULATOR-Explore-0077B6?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/basim-27?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-00D9FF?style=for-the-badge&logo=github&logoColor=black" />
+    <img src="https://img.shields.io/badge/VIEW_ALL_PROJECTS-161B22?style=for-the-badge&logo=github&logoColor=00D9FF" />
   </a>
 </p>
 
+
 ---
+
 
 ### GITHUB ANALYTICS
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=basim-27&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&include_all_commits=true" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=basim-27&layout=compact&theme=github_dark&hide_border=true" />
+  <img src="https://img.shields.io/github/followers/basim-27?style=for-the-badge&logo=github&label=FOLLOWERS&color=0077B6" />
+  <img src="https://img.shields.io/github/repos/basim-27?style=for-the-badge&logo=github&label=REPOSITORIES&color=00D9FF" />
+  <img src="https://img.shields.io/github/stars/basim-27?style=for-the-badge&logo=github&label=STARS&color=0077B6" />
 </p>
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=basim-27&theme=github-compact&hide_border=true&area=true" />
+  <img width="95%" src="https://ghchart.rshah.org/00D9FF/basim-27" alt="GitHub Contribution Graph" />
 </p>
+
+<p align="center">
+  <i>Consistency over perfection. Progress over excuses.</i>
+</p>
+
 
 ---
 
